@@ -1,51 +1,34 @@
-# Basa Vara Chuktipotro — Easy CV BD | বাসা ভাড়া চুক্তিপত্র ফরম্যাট
+# বাসা ভাড়া চুক্তিপত্র ফরম্যাট — House Rent Agreement Bangladesh
 
-**House rent agreement (basa vara chuktipotro) format and generator for Bangladesh.** Prepare a house/flat rent agreement with the Easy CV BD legal generator — owner, tenant, rent, advance, duration and conditions — then download/print. Public demo/SEO guide only, README only, no source code. Format guide, not legal advice.
+বাসা বা ফ্ল্যাট ভাড়া নেওয়ার সময় ভাড়া, অগ্রিম, মেয়াদ ও শর্ত লিখিত থাকলে মালিক-ভাড়াটিয়া দুই পক্ষই নিশ্চিন্ত থাকে। Easy CV BD-এর এই generator দিয়ে মালিক, ভাড়াটিয়া ও ফ্ল্যাটের তথ্যসহ একটি পরিষ্কার **বাসা ভাড়া চুক্তিপত্র** তৈরি করে সাক্ষীসহ স্বাক্ষর করা যায়।
 
-**বাংলাদেশের জন্য বাসা ভাড়া চুক্তিপত্র ফরম্যাট ও জেনারেটর।** Easy CV BD লিগ্যাল জেনারেটর দিয়ে মালিক, ভাড়াটিয়া, ভাড়া, অগ্রিম, মেয়াদ ও শর্তসহ বাসা/ফ্ল্যাট ভাড়া চুক্তি তৈরি করে ডাউনলোড/প্রিন্ট করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই। ফরম্যাট গাইড, আইনি পরামর্শ নয়।
+👉 **[বাসা ভাড়া চুক্তিপত্র তৈরি করুন](https://easycvbd.com/legal/basa-vara-chuktipotro.php)** · [সব আইনি ডকুমেন্ট](https://easycvbd.com/legal/index.php)
 
-## Live generator / লাইভ জেনারেটর
+## চুক্তিতে যা যা থাকে
 
-👉 https://easycvbd.com/legal/basa-vara-chuktipotro.php
+- **মালিক ও ভাড়াটিয়ার পরিচয়** — দুই পক্ষের নাম-ঠিকানা
+- **বাসা/ফ্ল্যাটের বিবরণ** — ঠিকানা ও কোন অংশ ভাড়া দেওয়া হচ্ছে
+- **মাসিক ভাড়া ও অগ্রিম** — ভাড়ার পরিমাণ এবং advance-এর হিসাব
+- **মেয়াদ** — চুক্তি কতদিনের জন্য কার্যকর থাকবে
+- **শর্তাবলি** — ভাড়া পরিশোধ, বিল, রক্ষণাবেক্ষণ ও বাসা ছাড়ার নোটিশসংক্রান্ত শর্ত
+- **সাক্ষী ও স্বাক্ষর** — উভয় পক্ষ ও সাক্ষীদের স্বাক্ষরের জায়গা
 
-All legal tools / সব লিগ্যাল টুল: https://easycvbd.com/legal/index.php | Main site / মূল সাইট: https://easycvbd.com/
+## কীভাবে তৈরি করবেন
 
-## Features (English)
+1. Generator-এ মালিক, ভাড়াটিয়া ও ফ্ল্যাটের তথ্য পূরণ করুন।
+2. ভাড়া, অগ্রিম ও শর্ত যাচাই করে download/print করুন।
+3. সাক্ষীসহ স্বাক্ষর করে দুই পক্ষ এক কপি করে রাখুন।
 
-- House/flat rent agreement format Bangladesh
-- Rent, advance, duration and condition sections
-- Fill-in generator, print-ready output
-- Mobile and computer friendly
+## সাধারণ প্রশ্ন
 
-## ফিচারসমূহ (বাংলা)
+**স্ট্যাম্প পেপার লাগবে কি?**
+ভাড়া চুক্তিতে প্রায়ই স্ট্যাম্প পেপার ব্যবহৃত হয়; মেয়াদ ও পরিমাণ অনুযায়ী যাচাই করুন।
 
-- বাংলাদেশে বাসা/ফ্ল্যাট ভাড়া চুক্তিপত্র ফরম্যাট
-- ভাড়া, অগ্রিম, মেয়াদ ও শর্ত সেকশন
-- পূরণযোগ্য জেনারেটর, প্রিন্ট-রেডি আউটপুট
-- মোবাইল ও কম্পিউটারে চলে
+**দোকান ভাড়ার জন্যও হবে?**
+বাণিজ্যিক ভাড়ার জন্য আলাদা [Commercial Rent Agreement](https://easycvbd.com/legal/commercial_rent_agreement.php) রয়েছে।
 
-## How to use / কীভাবে ব্যবহার করবেন
+*এটি প্রচলিত ফরম্যাটের খসড়া, আইনি পরামর্শ নয়।*
 
-1. Open the live generator. / লাইভ জেনারেটর খুলুন।
-2. Enter owner, tenant and flat details. / মালিক, ভাড়াটিয়া ও ফ্ল্যাটের তথ্য দিন।
-3. Download/print; sign with witnesses. / ডাউনলোড/প্রিন্ট করে সাক্ষীসহ স্বাক্ষর করুন।
+---
 
-## Screenshot / স্ক্রিনশট
-
-Screenshot placeholder: live generator above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ জেনারেটর উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-basa vara chuktipotro, house rent agreement bangladesh, বাসা ভাড়া চুক্তিপত্র, ফ্ল্যাট ভাড়া চুক্তি ফরম্যাট, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Legal advice?** No, format guide only; consult a lawyer.
-**Stamp paper?** Rent agreements often use stamp paper.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**আইনি পরামর্শ কি?** না, শুধু ফরম্যাট গাইড; আইনজীবীর পরামর্শ নিন।
-**স্ট্যাম্প লাগবে কি?** ভাড়া চুক্তিতে প্রায়ই স্ট্যাম্প ব্যবহৃত হয়।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — আইনি ডকুমেন্ট ও career tools: [easycvbd.com](https://easycvbd.com/)*
